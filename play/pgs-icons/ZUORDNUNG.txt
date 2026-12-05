@@ -1,0 +1,20 @@
+Alpine Rush – Play Games Grafiken
+
+=== Eigenschaften (3) ===
+Beschreibung:
+Alpine Rush is a 3D snowboard endless runner. Race down snowy mountain lanes, dodge obstacles, collect coins, grab magnets and boosts, and chase your best distance.
+
+Symbol:                 game_icon.png
+Vorstellungsgrafik:     feature_graphic_1024x500.png
+
+=== Erfolge (10) ===
+First Ride        first_ride.png
+Coin Collector    coins_50.png
+100 Meters        distance_100.png
+500 Meters        distance_500.png
+Kilometer Rush    distance_1000.png
+Magnetic          first_magnet.png
+Speed!            first_boost.png
+Slide Master      slide_10.png
+New Look          buy_skin.png
+Treasure Hunter   coins_200.png

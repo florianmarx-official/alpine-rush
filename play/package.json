@@ -1,0 +1,11 @@
+{
+  "name": "alpine-rush-play",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Google Play Android Publisher API uploader for Alpine Rush",
+  "main": "upload-internal.js",
+  "type": "commonjs",
+  "dependencies": {
+    "googleapis": "^144.0.0"
+  }
+}
